@@ -1,0 +1,64 @@
+{
+  "navigation": {
+    "home": "Home",
+    "add": "Add Expense",
+    "expenses": "Expenses",
+    "reports": "Reports",
+    "settings": "Settings"
+  },
+  "dashboard": {
+    "title": "Expenses",
+    "totalSpent": "Total Spent",
+    "todaySpending": "Today's Spending",
+    "monthlyBudget": "Monthly Budget",
+    "remainingBudget": "Remaining Budget"
+  },
+  "expense": {
+    "add": "Add Expense",
+    "amount": "Amount",
+    "category": "Category",
+    "date": "Date",
+    "note": "Note (Optional)",
+    "paymentMethod": "Payment Method",
+    "save": "Save Expense",
+    "success": "Expense saved successfully!"
+  },
+  "categories": {
+    "groceries": "Groceries",
+    "household": "Household",
+    "electricity": "Electricity",
+    "water": "Water",
+    "fuel": "Fuel",
+    "medical": "Medical",
+    "education": "Education",
+    "mobile_internet": "Mobile/Internet",
+    "transport": "Transport",
+    "food": "Food",
+    "shopping": "Shopping",
+    "other": "Other"
+  },
+  "paymentMethods": {
+    "cash": "Cash",
+    "upi": "UPI",
+    "debit_card": "Debit Card",
+    "credit_card": "Credit Card",
+    "bank_transfer": "Bank Transfer"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "monthlyBudget": "Monthly Budget",
+    "currency": "Currency",
+    "save": "Save Settings",
+    "success": "Settings saved!"
+  },
+  "reports": {
+    "spendingByCategory": "Spending by Category",
+    "dailyTrend": "Daily Spending Trend"
+  },
+  "common": {
+    "noExpenses": "No expenses found",
+    "edit": "Edit",
+    "delete": "Delete"
+  }
+}

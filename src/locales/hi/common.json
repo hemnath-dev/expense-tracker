@@ -1,0 +1,64 @@
+{
+  "navigation": {
+    "home": "होम",
+    "add": "खर्च जोड़ें",
+    "expenses": "खर्च",
+    "reports": "रिपोर्ट",
+    "settings": "सेटिंग्स"
+  },
+  "dashboard": {
+    "title": "खर्च",
+    "totalSpent": "कुल खर्च",
+    "todaySpending": "आज का खर्च",
+    "monthlyBudget": "मासिक बजट",
+    "remainingBudget": "शेष बजट"
+  },
+  "expense": {
+    "add": "खर्च जोड़ें",
+    "amount": "रकम",
+    "category": "श्रेणी",
+    "date": "तारीख",
+    "note": "विवरण (वैकल्पिक)",
+    "paymentMethod": "भुगतान विधि",
+    "save": "खर्च सहेजें",
+    "success": "खर्च सफलतापूर्वक सहेजा गया!"
+  },
+  "categories": {
+    "groceries": "किराना",
+    "household": "घरेलू",
+    "electricity": "बिजली",
+    "water": "पानी",
+    "fuel": "ईंधन",
+    "medical": "चिकित्सा",
+    "education": "शिक्षा",
+    "mobile_internet": "मोबाइल/इंटरनेट",
+    "transport": "परिवहन",
+    "food": "भोजन",
+    "shopping": "खरीदारी",
+    "other": "अन्य"
+  },
+  "paymentMethods": {
+    "cash": "नकद",
+    "upi": "यूपीआई (UPI)",
+    "debit_card": "डेबिट कार्ड",
+    "credit_card": "क्रेडिट कार्ड",
+    "bank_transfer": "बैंक ट्रांसफर"
+  },
+  "settings": {
+    "title": "सेटिंग्स",
+    "language": "भाषा",
+    "monthlyBudget": "मासिक बजट",
+    "currency": "मुद्रा",
+    "save": "सेटिंग्स सहेजें",
+    "success": "सेटिंग्स सहेजी गईं!"
+  },
+  "reports": {
+    "spendingByCategory": "श्रेणी के अनुसार खर्च",
+    "dailyTrend": "दैनिक खर्च का रुझान"
+  },
+  "common": {
+    "noExpenses": "कोई खर्च नहीं मिला",
+    "edit": "संपादित करें",
+    "delete": "हटाएं"
+  }
+}
